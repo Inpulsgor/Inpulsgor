@@ -27,12 +27,11 @@ Most of my commercial work is in private repositories, so GitHub represents only
 
 ## Socials & Links
 
-<!-- Replace YOUR_EMAIL, YOUR_GITHUB_USERNAME and YOUR_TELEGRAM_USERNAME with your actual contact details before publishing. -->
 <p>
-  <a href="mailto:YOUR_EMAIL"><img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Gmail" title="Gmail" /></a>&nbsp;
-  <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" title="GitHub" /></a>&nbsp;
-  <a href="https://www.linkedin.com/in/dmsmakovskyi/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;
-  <a href="https://t.me/YOUR_TELEGRAM_USERNAME"><img src="./assets/telegram.svg" width="48" height="48" alt="Telegram" title="Telegram" /></a>
+  <a href="mailto:dmsmakovskyi@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Gmail" title="Gmail" /></a>&nbsp;
+  <a href="https://github.com/Inpulsgor"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" title="GitHub" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/dmsmakovskyi"><img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;
+  <a href="https://t.me/dmsmakovskyi"><img src="./assets/telegram.svg" width="48" height="48" alt="Telegram" title="Telegram" /></a>
 </p>
 
 ## Tech Stack
