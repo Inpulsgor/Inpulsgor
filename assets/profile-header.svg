@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Dmytro Smakovskyi — Frontend Engineer</title>
+  <desc id="desc">Dark navy banner with flowing violet and cyan neon waves. Mobile and web development with React, Next.js, TypeScript, React Native and Node.js.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#100b2e"/><stop offset=".5" stop-color="#090e25"/><stop offset="1" stop-color="#071827"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2=".2">
+      <stop stop-color="#a855f7"/><stop offset=".32" stop-color="#722dff"/><stop offset=".62" stop-color="#19d9ff"/><stop offset=".82" stop-color="#5951ff"/><stop offset="1" stop-color="#00c8ff"/>
+    </linearGradient>
+    <linearGradient id="reverse" x1="0" y1=".2" x2="1" y2="0">
+      <stop stop-color="#22d3ee"/><stop offset=".36" stop-color="#6435ee"/><stop offset=".65" stop-color="#e879f9"/><stop offset="1" stop-color="#1488fa"/>
+    </linearGradient>
+    <linearGradient id="heading" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#d47aff"/><stop offset=".52" stop-color="#a5b4fc"/><stop offset="1" stop-color="#48d9ff"/>
+    </linearGradient>
+    <radialGradient id="violet"><stop stop-color="#7328ff" stop-opacity=".42"/><stop offset="1" stop-color="#7328ff" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cyan"><stop stop-color="#008cff" stop-opacity=".32"/><stop offset="1" stop-color="#008cff" stop-opacity="0"/></radialGradient>
+    <linearGradient id="ribbon" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#5540f5" stop-opacity=".27"/><stop offset="1" stop-color="#131040" stop-opacity="0"/></linearGradient>
+    <filter id="glow" x="-20%" y="-100%" width="140%" height="300%"><feGaussianBlur stdDeviation="7"/></filter>
+    <clipPath id="clip"><rect width="1200" height="320" rx="15"/></clipPath>
+  </defs>
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="320" fill="url(#bg)"/>
+    <ellipse cx="130" cy="15" rx="320" ry="155" fill="url(#violet)"/>
+    <ellipse cx="1130" cy="48" rx="300" ry="160" fill="url(#cyan)"/>
+    <ellipse cx="590" cy="320" rx="400" ry="115" fill="url(#violet)" opacity=".55"/>
+    <!-- Upper-right light ribbon -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 12; 0 0" dur="10s" repeatCount="indefinite"/>
+      <path d="M 735 78 C 865 2 932 86 1045 28 S 1168 -29 1255 -33 L 1255 -100 L 735 -100 Z" fill="url(#ribbon)"/>
+      <path d="M 735 78 C 865 2 932 86 1045 28 S 1168 -29 1255 -33" fill="none" stroke="url(#neon)" stroke-width="12" opacity=".7" filter="url(#glow)"/>
+      <path d="M 735 78 C 865 2 932 86 1045 28 S 1168 -29 1255 -33" fill="none" stroke="url(#neon)" stroke-width="1.7" opacity=".86"/>
+    </g>
+    <!-- Layered lower waves, moving gently at different speeds -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 -12; 0 0" dur="8s" repeatCount="indefinite"/>
+      <path d="M -60 225 C 100 217 162 310 308 289 S 495 216 638 252 S 820 339 985 278 S 1133 216 1260 235 L1260 370 H-60 Z" fill="url(#ribbon)"/>
+      <path d="M -60 225 C 100 217 162 310 308 289 S 495 216 638 252 S 820 339 985 278 S 1133 216 1260 235" stroke="url(#neon)" stroke-width="17" opacity=".68" fill="none" filter="url(#glow)"/>
+      <path d="M -60 225 C 100 217 162 310 308 289 S 495 216 638 252 S 820 339 985 278 S 1133 216 1260 235" stroke="url(#neon)" stroke-width="2.6" fill="none"/>
+      <path d="M -60 225 C 100 217 162 310 308 289 S 495 216 638 252 S 820 339 985 278 S 1133 216 1260 235" stroke="#d5dfff" stroke-width=".65" opacity=".68" fill="none"/>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0; 0 10; 0 0" dur="11s" repeatCount="indefinite"/>
+      <path d="M -65 313 C 77 248 171 252 299 303 S 497 319 610 287 S 782 247 907 290 S 1082 304 1260 254" stroke="url(#reverse)" stroke-width="11" fill="none" opacity=".55" filter="url(#glow)"/>
+      <path d="M -65 313 C 77 248 171 252 299 303 S 497 319 610 287 S 782 247 907 290 S 1082 304 1260 254" stroke="url(#reverse)" stroke-width="1.8" fill="none" opacity=".9"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+      <text x="600" y="129" fill="#f5f7ff" font-size="56" font-weight="700" letter-spacing="-.9">Dmytro Smakovskyi</text>
+      <text x="600" y="176" fill="url(#heading)" font-size="28" font-weight="700">Frontend Engineer · Mobile &amp; Web Development</text>
+      <text x="600" y="216" fill="#d0d6ed" font-size="15" font-weight="600" letter-spacing="1.2">REACT  ·  REACT NATIVE  ·  NODE.JS  ·  NEXT.JS  ·  TYPESCRIPT</text>
+    </g>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="319" rx="15" fill="none" stroke="#454769" stroke-opacity=".65"/>
+</svg>

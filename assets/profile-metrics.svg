@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="88" viewBox="0 0 900 88" role="img" aria-labelledby="title desc">
+<title id="title">Professional highlights</title><desc id="desc">Around 6 years of experience; Web and Mobile Development; Poland Location; Open to work, Availability.</desc>
+<g fill="#0f141a" stroke="#30363d" stroke-width="1">
+<rect x="1" y="8" width="217" height="72" rx="8"/>
+<rect x="228" y="8" width="217" height="72" rx="8"/>
+<rect x="455" y="8" width="217" height="72" rx="8"/>
+<rect x="682" y="8" width="217" height="72" rx="8"/>
+</g>
+<g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+<text x="110.0" y="33" fill="#58a6ff" font-size="14" font-weight="700">~6</text>
+<text x="110.0" y="64" fill="#e6edf3" font-size="13">Years of experience</text>
+<text x="337.0" y="33" fill="#58a6ff" font-size="14" font-weight="700">Web &amp; Mobile</text>
+<text x="337.0" y="64" fill="#e6edf3" font-size="13">Development</text>
+<text x="564.0" y="33" fill="#58a6ff" font-size="14" font-weight="700">Poland</text>
+<text x="564.0" y="64" fill="#e6edf3" font-size="13">Location</text>
+<circle cx="734.0" cy="28.5" r="3.5" fill="#3fb950"/>
+<text x="797.0" y="33" fill="#3fb950" font-size="14" font-weight="700">Open to work</text>
+<text x="791.0" y="64" fill="#e6edf3" font-size="13">Availability</text>
+</g>
+</svg>
