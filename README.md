@@ -1,46 +1,149 @@
-### About Me:
+<div align="center">
+  <img src="./assets/profile-header.svg" width="100%" alt="Dmytro Smakovskyi — Frontend Engineer · Mobile &amp; Web Development" />
 
-![Metrics](https://metrics.lecoq.io/Inpulsgor?template=classic&isocalendar=1&languages=1&people=1&lines=1&isocalendar.duration=half-year&languages.limit=8&languages.threshold=0%25&languages.colors=github&languages.sections=most-used&languages.indepth=false&languages.analysis.timeout=15&languages.categories=markup%2C%20programming&languages.recent.categories=markup%2C%20programming&languages.recent.load=300&languages.recent.days=14&people.limit=24&people.identicons=false&people.size=28&people.types=followers%2C%20following&people.shuffle=false&config.timezone=Europe%2FKiev)
+</div>
 
-### Technologies and Tools I use:
-<img align="left" alt="HTML5" width="32px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/html/html.png" />
-<img align="left" alt="CSS3" width="32px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/css/css.png" />
-<img align="left" alt="Sass" width="32px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/sass/sass.png" />
-<img align="left" alt="GitHub" width="32px" src="https://raw.githubusercontent.com/github/explore/78df643247d429f6cc873026c0622819ad797942/topics/github/github.png" />
-<img align="left" alt="Terminal" width="32px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" />
-<img align="left" alt="React" width="32px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/react/react.png" />
-<img align="left" alt="Node.js" width="32px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/nodejs/nodejs.png" />
-<img align="left" alt="VSCode" width="32px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/visual-studio-code/visual-studio-code.png" />
-<img align="left" src="https://www.vectorlogo.zone/logos/js_webpack/js_webpack-icon.svg" alt="webpack" width="32" />
-<img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="32" />
-<img align="left" alt="Postman" width="32px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/javascript/javascript.png" />
-<img align="left" alt="TypeScript" width="32px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/typescript/typescript.png" />
-<img align="left" alt="React" width="32px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/redux/redux.png" />
-<img align="left" alt="MongoDB" width="32px" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/mongodb/mongodb.png" />
-<img aling="left" src="https://styled-components.com/logo.png" alt="sass" width="32" />
+## About Me
 
+I'm a **Software Engineer with around six years of commercial experience**, specializing in frontend engineering and the development of scalable web and cross-platform mobile applications. My core expertise spans **React, Next.js, React Native, and TypeScript**, complemented by experience in backend development and API integrations with Node.js.
 
-### Get In Touch! 🤭
+My professional experience includes complex SaaS platforms, customer portals, data-intensive dashboards, interactive mapping solutions, and business-critical applications developed in collaboration with international, cross-functional teams.
 
-<!-- [![Linkedin Badge](https://img.shields.io/badge/-Smakovskyi-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/dmsmakovskyi/)](https://www.linkedin.com/in/dmsmakovskyi/) -->
-[![Github Badge](https://img.shields.io/badge/-Inpulsgor-grey?style=flat-square&logo=Github&logoColor=white&link=https://github.com/Inpulsgor)](https://github.com/Inpulsgor)
-[![Gmail Badge](https://img.shields.io/badge/-dmsmakovskyi-white?style=flat-square&logo=Gmail&logoColor=red&link=mailto:dmsmakovskyi@gmail.com)](mailto:dmsmakovskyi@gmail.com)
-<!-- 
-<details>
-  <summary>
-    GitHub Stats
-  </summary>
-  <a href="https://github.com/Inpulsgor/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api?username=Inpulsgor&count_private=true&include_all_commits=true" alt="Inpuls GitHub Stats"/>
-  </a>
-</details>
-<details>
-  <summary>
-    GitHub Top Languages
-  </summary>
-  <a href="https://github.com/Inpulsgor/github-readme-stats">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Inpulsgor&layout=compact" alt="Inpuls GitHub Top Languages"/>
-  </a>
-</details>
- -->
+I approach software development with a strong emphasis on **architecture, performance, maintainability, and long-term product quality**. Beyond interface implementation, my work encompasses reusable component systems, design systems, server-side rendering, API integration, state management, and data visualization. I apply engineering practices such as automated testing, CI/CD, and code reviews to support reliable software delivery.
 
+I'm particularly interested in solving complex engineering challenges, improving existing systems, and translating business requirements into well-structured technical solutions. I am continuously expanding my expertise in backend development, system design, full-stack engineering, and AI-assisted development, while maintaining frontend engineering as my core specialization.
+
+Based in **Gdańsk, Poland**, with experience collaborating across distributed international teams.
+
+<p align="center">
+  <img src="./assets/profile-metrics.svg" width="100%" alt="Around 6 years of experience | Web &amp; Mobile Development | Poland | Open to work" />
+</p>
+
+## Professional Experience
+
+My commercial experience includes B2B SaaS products, customer portals, data-intensive dashboards, and business applications. I enjoy collaborating with cross-functional teams, taking ownership of frontend solutions, and improving engineering practices.
+
+Most of my commercial work is in private repositories, so GitHub represents only a part of my professional background.
+
+## Socials & Links
+
+<!-- Replace YOUR_EMAIL, YOUR_GITHUB_USERNAME and YOUR_TELEGRAM_USERNAME with your actual contact details before publishing. -->
+<p>
+  <a href="mailto:YOUR_EMAIL"><img src="https://skillicons.dev/icons?i=gmail" width="48" height="48" alt="Gmail" title="Gmail" /></a>&nbsp;
+  <a href="https://github.com/YOUR_GITHUB_USERNAME"><img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" title="GitHub" /></a>&nbsp;
+  <a href="https://www.linkedin.com/in/dmsmakovskyi/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" height="48" alt="LinkedIn" title="LinkedIn" /></a>&nbsp;
+  <a href="https://t.me/YOUR_TELEGRAM_USERNAME"><img src="./assets/telegram.svg" width="48" height="48" alt="Telegram" title="Telegram" /></a>
+</p>
+
+## Tech Stack
+
+#### Languages
+
+![TypeScript, JavaScript, HTML, CSS](https://skills.syvixor.com/api/icons?i=ts,js,html,css&perline=8&radius=40)
+
+#### Frontend & Mobile
+
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=react,nextjs,reactnative&amp;radius=40" height="48" alt="React, Next.js, React Native" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=expo" width="48" height="48" alt="Expo" title="Expo" />
+</p>
+
+#### UI & Styling
+
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=chakraui,materialui,tailwind&amp;radius=40" height="48" alt="Chakra UI, Material UI, Tailwind CSS" />
+  <img src="https://api.iconify.design/simple-icons/reacthookform.svg?color=%23EC5990" width="48" height="48" alt="React Hook Form" title="React Hook Form" />
+  <img src="https://api.iconify.design/simple-icons/zod.svg?color=%233068B7" width="48" height="48" alt="Zod" title="Zod" />
+  <img src="https://skillicons.dev/icons?i=styledcomponents" width="48" height="48" alt="Styled Components" title="Styled Components" />
+  <img src="./assets/yup.svg" width="48" height="48" alt="Yup" title="Yup" />
+</p>
+
+#### State Management
+
+<p>
+  <img src="https://skillicons.dev/icons?i=redux" width="48" height="48" alt="Redux" title="Redux" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=zustand" width="48" height="48" alt="Zustand" title="Zustand" />
+</p>
+
+#### Data Visualization & Interactive Maps
+
+<p>
+  <img src="./assets/recharts.svg" width="48" height="48" alt="Recharts" title="Recharts" />
+  <img src="https://api.iconify.design/simple-icons/mapbox.svg?color=%2358A6FF" width="48" height="48" alt="Mapbox" title="Mapbox" />
+  <img src="https://api.iconify.design/simple-icons/leaflet.svg?color=%23199900" width="48" height="48" alt="Leaflet" title="Leaflet" />
+  <img src="./assets/tanstack-table.svg" width="48" height="48" alt="TanStack Table" title="TanStack Table" />
+</p>
+
+#### Data Fetching & APIs
+
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=reactquery,graphql,apollographql&amp;radius=40" height="48" alt="React Query, GraphQL, Apollo" />
+  <img src="https://skillicons.dev/icons?i=postman" width="48" height="48" alt="Postman" title="Postman" />
+  <img src="https://go-skill-icons.vercel.app/api/icons?i=axios" width="48" height="48" alt="Axios" title="Axios" />
+  <img src="./assets/rest-api.svg" width="48" height="48" alt="REST API" title="REST API" />
+  <img src="./assets/signalr.svg" width="48" height="48" alt="SignalR" title="SignalR" />
+</p>
+
+#### Backend, Databases & CMS
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,postgres" alt="Node.js and PostgreSQL" title="Node.js and PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=nestjs" width="48" height="48" alt="NestJS" title="NestJS" />
+  <img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase" title="Firebase" />
+  <img src="https://api.iconify.design/logos/typeorm.svg" width="48" height="48" alt="TypeORM" title="TypeORM" />
+  <img src="https://skills.syvixor.com/api/icons?i=strapi&amp;radius=40" width="48" height="48" alt="Strapi" title="Strapi" />
+</p>
+
+#### Development Tools & Infrastructure
+
+![Git, GitHub, Docker, Azure, VS Code](https://skills.syvixor.com/api/icons?i=git,github,docker,azure,vscode&perline=8&radius=40)
+
+#### Build Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=vite" width="48" height="48" alt="Vite" title="Vite" />
+  <img src="https://skillicons.dev/icons?i=webpack" width="48" height="48" alt="Webpack" title="Webpack" />
+</p>
+
+#### Design Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=figma" width="48" height="48" alt="Figma" title="Figma" />
+  <img src="./assets/claude-design.svg" width="48" height="48" alt="Claude Design" title="Claude Design" />
+</p>
+
+#### AI-assisted Development
+
+<p>
+  <img src="https://skills.syvixor.com/api/icons?i=claudeai&amp;radius=40" width="48" height="48" alt="Claude" title="Claude" />
+  <img src="https://api.iconify.design/simple-icons/githubcopilot.svg?color=%2358A6FF" width="48" height="48" alt="GitHub Copilot" title="GitHub Copilot" />
+  <img src="https://api.iconify.design/simple-icons/cursor.svg?color=%238B949E" width="48" height="48" alt="Cursor" title="Cursor" />
+</p>
+
+## Engineering Focus
+
+<table>
+  <tr>
+    <td valign="top" width="50%">
+      <ul>
+        <li>🏗️ Frontend Architecture</li>
+        <li>⚡ Performance Optimization</li>
+        <li>🧩 Full-Stack Development</li>
+      </ul>
+    </td>
+    <td valign="top" width="50%">
+      <ul>
+        <li>📱 Mobile Development</li>
+        <li>📦 Scalable Applications</li>
+        <li>🤖 AI-assisted Engineering</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+## Currently Exploring
+
+- Backend development with Node.js and NestJS
+- Full-stack application architecture and system design
+- AI agents and AI-assisted software development workflows
+- Mobile application development with Expo
